@@ -165,7 +165,7 @@ const Navbar = () => {
                   </button>
                 ) : (
                   <Link
-                    to="/admin/login"
+                    to="/admin/auth"
                     onClick={() => setIsMobileOpen(false)}
                     className="flex items-center gap-3 px-4 py-3 rounded-lg text-sm font-medium text-accent-cyan hover:bg-white/5 transition-all"
                   >
